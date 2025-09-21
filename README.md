@@ -24,4 +24,4 @@ A simple weather application that displays current weather conditions for any ci
 
 ## screenshot
 
-![weather-app screenshot](screenshot.png)
+![Weather App screenshot](Screenshot.png)
